@@ -1,22 +1,22 @@
 [
  {
   "metric": "EZPawn items scanned",
-  "value": 67163,
-  "note": ""
+  "value": 26124,
+  "note": "Partial today: EZPawn's site stopped answering partway through, so only about 40% of its items were scanned. Earlier EZPawn deals were rechecked one by one."
  },
  {
   "metric": "Cash America items in range",
-  "value": 101716,
+  "value": 101703,
   "note": ""
  },
  {
   "metric": "Cash America items checked",
-  "value": 70076,
+  "value": 70254,
   "note": ""
  },
  {
   "metric": "Gold pieces priced vs. melt",
-  "value": 25429,
+  "value": 22849,
   "note": ""
  },
  {
@@ -26,22 +26,22 @@
  },
  {
   "metric": "Deals flagged",
-  "value": 92,
+  "value": 89,
   "note": ""
  },
  {
   "metric": "Gold price used ($/oz)",
-  "value": 3785.15,
+  "value": 3779.17,
   "note": "metalcharts.org spot"
  },
  {
   "metric": "Silver price used ($/oz)",
-  "value": 45.68,
+  "value": 45.2,
   "note": "metalcharts.org spot"
  },
  {
   "metric": "Updated",
-  "value": "Updated Tue 5:21 am",
+  "value": "Updated Wed 5:27 am",
   "note": "Last scan time, Houston time"
  }
 ]
