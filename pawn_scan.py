@@ -28,6 +28,8 @@ GEAR_NAME = re.compile(r"scope|sight|optic|night vision|thermal|range ?finder|gu
 SUPP = re.compile(r"suppressor|silencer|silencerco|surefire|dead air|rugged|\byhm\b|yankee hill|thunder beast|huxwrx|banish|\bcgs\b|griffin armament|\bq llc\b|otter creek|\bhux\b", re.I)
 JBRAND = re.compile(r"tiffany|\bt ?& ?co\b|cartier|yurman|van cleef|\bvca\b|alhambra|bvlgari|bulgari|john hardy|roberto coin|mikimoto|buccellati|messika|pomellato|chopard|herm[eè]s", re.I)
 POWER = re.compile(r"\bhonda\b.*(generator|\beu\d|\beb\d|\bem\d|\beg\d)|(generator|\beu\d{4}).*\bhonda\b|\bstihl\b|husqvarna", re.I)
+LANDBRAND = re.compile(r"\bstihl\b|husqvarna|\becho\b|redmax|red max|shindaiwa|tanaka|\bego\b.*commercial|makita.*(36v|40v|xgt)", re.I)
+LANDGEAR = re.compile(r"blower|trimmer|string|edger|hedge|pole ?saw|pole ?pruner|brush ?cutter|clearing saw|sprayer|mist|multi-?task|kombi|chain ?saw|cut-?off|concrete saw", re.I)
 SCANNER = re.compile(r"autel|maxisys|maxicom|maxiim|x-?431|topdon|snap[- ]?on.*(zeus|solus|verus|triton|modis|apollo)|matco.*maximus", re.I)
 BOW = re.compile(r"mathews|\bhoyt\b|bowtech|elite archery|\bprime\b|\bpse\b|ravin|tenpoint|excalibur", re.I)
 AUDIO = re.compile(r"pioneer ?dj|\bcdj|\bdjm|\bxdj|ddj-?(1000|flx10|rev7|sx3)|\brane\b|denon ?dj|\bprime ?4|sm7b|\bksm\d|\bbeta ?(58|87|91)|neumann|md ?421|\bmkh ?(416|50|8040)\b|\bc ?414|universal audio|\bapollo|ulxd|axient|\bslxd", re.I)
@@ -159,6 +161,8 @@ def main():
             watches.append(base)
         elif "Clothing" in parent and (BAG.search(text) or LUGGAGE.search(text)) and price <= 600:
             bags.append(dict(base, kind="luggage") if re.search(r"luggage|suitcase|carry-?on|keepall|horizon|pegase|duffel", text, re.I) else base)
+        elif LANDBRAND.search(text) and LANDGEAR.search(text) and not re.search(r"snow", text, re.I) and 60 <= price <= TOOL_MAX:
+            tools.append(dict(base, kind="landscape"))
         elif ("Tools" in parent or "Automotive" in parent) and (TOOL.search(text) or SCANNER.search(text) or POWER.search(text)) and 40 <= price <= TOOL_MAX:
             tools.append(dict(base, kind="power") if POWER.search(text) else dict(base, kind="scanner") if SCANNER.search(text) else base)
         elif "Sporting" in parent and BOW.search(text) and re.search(r"\bbow\b|compound|crossbow", text, re.I) and 100 <= price <= 1000:
@@ -196,6 +200,8 @@ def main():
             watches.append(base)
         elif (r["_cat"] == "9360" or r["_cat"].startswith("term:")) and (BAG.search(d) or LUGGAGE.search(d)) and price <= 600 and "REPLICA" not in d.upper():
             bags.append(dict(base, kind="luggage") if re.search(r"luggage|suitcase", name + " " + d, re.I) else base)
+        elif r["_cat"] == "2000" and LANDBRAND.search(d) and LANDGEAR.search(name + " " + d) and 60 <= price <= TOOL_MAX:
+            tools.append(dict(base, kind="landscape"))
         elif r["_cat"] == "2000" and (TOOL.search(d) or SCANNER.search(d) or POWER.search(name + " " + d)) and 40 <= price <= TOOL_MAX \
                 and not re.search(r"mower|trimmer|edger|blower|tiller", name, re.I):
             tools.append(dict(base, kind="power") if POWER.search(name + " " + d) else dict(base, kind="scanner") if SCANNER.search(d) else base)
