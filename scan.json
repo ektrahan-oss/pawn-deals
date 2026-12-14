@@ -1,7 +1,7 @@
 [
  {
   "metric": "EZPawn items scanned",
-  "value": 66622,
+  "value": 66900,
   "note": ""
  },
  {
@@ -16,7 +16,7 @@
  },
  {
   "metric": "Gold pieces priced vs. melt",
-  "value": 4498,
+  "value": 4523,
   "note": "EZPawn only today."
  },
  {
@@ -27,21 +27,21 @@
  {
   "metric": "Deals flagged",
   "value": 33,
-  "note": "EZPawn only today."
+  "note": "EZPawn only today. No new deals since yesterday."
  },
  {
   "metric": "Gold price used ($/oz)",
-  "value": 3729.78,
+  "value": 3684.72,
   "note": "metalcharts.org spot"
  },
  {
   "metric": "Silver price used ($/oz)",
-  "value": 43.64,
+  "value": 42.69,
   "note": "metalcharts.org spot"
  },
  {
   "metric": "Updated",
-  "value": "Updated Sun 5:20 am",
+  "value": "Updated Mon 5:19 am",
   "note": "Last scan time, Houston time"
  }
 ]
