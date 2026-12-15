@@ -1,13 +1,13 @@
 [
  {
   "metric": "EZPawn items scanned",
-  "value": 66900,
-  "note": ""
+  "value": 24437,
+  "note": "EZPawn's site limited the scan today, so only about a third of its stores (24437 items) were checked. Deals at stores that were not reached are left off today."
  },
  {
   "metric": "Cash America items in range",
   "value": 0,
-  "note": "Cash America could not be scanned today (its search site is still returning 'Not Found'), so today's list is EZPawn only, with no firearms. Cash America deals will return when its site is back."
+  "note": "Cash America could not be scanned today (its search site is still returning 'Not Found'), so today's list is EZPawn only, with no firearms."
  },
  {
   "metric": "Cash America items checked",
@@ -16,8 +16,8 @@
  },
  {
   "metric": "Gold pieces priced vs. melt",
-  "value": 4523,
-  "note": "EZPawn only today."
+  "value": 1744,
+  "note": "EZPawn only, partial scan."
  },
  {
   "metric": "Gold listed below melt",
@@ -26,22 +26,22 @@
  },
  {
   "metric": "Deals flagged",
-  "value": 33,
-  "note": "EZPawn only today. No new deals since yesterday."
+  "value": 15,
+  "note": "EZPawn only, partial scan. 3 new since yesterday."
  },
  {
   "metric": "Gold price used ($/oz)",
-  "value": 3684.72,
+  "value": 3699.59,
   "note": "metalcharts.org spot"
  },
  {
   "metric": "Silver price used ($/oz)",
-  "value": 42.69,
+  "value": 42.75,
   "note": "metalcharts.org spot"
  },
  {
   "metric": "Updated",
-  "value": "Updated Mon 5:19 am",
+  "value": "Updated Tue 5:27 am",
   "note": "Last scan time, Houston time"
  }
 ]
