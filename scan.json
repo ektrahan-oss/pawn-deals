@@ -1,8 +1,8 @@
 [
  {
   "metric": "EZPawn items scanned",
-  "value": 66575,
-  "note": "Full scan today (the last few days were limited to about 18,000 items)."
+  "value": 66085,
+  "note": "Full scan."
  },
  {
   "metric": "Cash America items in range",
@@ -16,7 +16,7 @@
  },
  {
   "metric": "Gold pieces priced vs. melt",
-  "value": 4472,
+  "value": 4558,
   "note": "EZPawn only."
  },
  {
@@ -26,22 +26,22 @@
  },
  {
   "metric": "Deals flagged",
-  "value": 20,
-  "note": "EZPawn only. 4 new since yesterday; 2 of yesterday's (Lincoln TIG welder, Hilti TE 905 breaker) are gone."
+  "value": 18,
+  "note": "EZPawn only. 1 new since yesterday; 3 of yesterday's (the Taylor 914ce, Martin D-13 and Martin D-15M guitars) are gone."
  },
  {
   "metric": "Gold price used ($/oz)",
-  "value": 3654.3,
+  "value": 3654.04,
   "note": "metalcharts.org spot"
  },
  {
   "metric": "Silver price used ($/oz)",
-  "value": 42.64,
+  "value": 42.82,
   "note": "metalcharts.org spot"
  },
  {
   "metric": "Updated",
-  "value": "Updated Fri 5:20 am",
+  "value": "Updated Sat 5:21 am",
   "note": "Last scan time, Houston time"
  }
 ]
