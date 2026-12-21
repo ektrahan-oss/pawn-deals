@@ -1,7 +1,7 @@
 [
  {
   "metric": "EZPawn items scanned",
-  "value": 65717,
+  "value": 65740,
   "note": "Full scan."
  },
  {
@@ -16,7 +16,7 @@
  },
  {
   "metric": "Gold pieces priced vs. melt",
-  "value": 4565,
+  "value": 4563,
   "note": "EZPawn only."
  },
  {
@@ -27,21 +27,21 @@
  {
   "metric": "Deals flagged",
   "value": 18,
-  "note": "EZPawn only. None new since yesterday; all 18 of yesterday's are still listed at the same prices."
+  "note": "EZPawn only. None new since yesterday; all 18 of yesterday's are still listed at the same prices. A newly listed Stihl concrete saw ($301, no model given) was checked but did not clear the $75 profit minimum."
  },
  {
   "metric": "Gold price used ($/oz)",
-  "value": 3653.98,
+  "value": 3648.04,
   "note": "metalcharts.org spot"
  },
  {
   "metric": "Silver price used ($/oz)",
-  "value": 42.67,
+  "value": 42.77,
   "note": "metalcharts.org spot"
  },
  {
   "metric": "Updated",
-  "value": "Updated Sun 5:19 am",
+  "value": "Updated Mon 5:20 am",
   "note": "Last scan time, Houston time"
  }
 ]
