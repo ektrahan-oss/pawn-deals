@@ -1,13 +1,13 @@
 [
  {
   "metric": "EZPawn items scanned",
-  "value": 65740,
-  "note": "Full scan."
+  "value": 19734,
+  "note": "Partial scan: EZPawn's site started refusing requests partway through, so only about a third of the usual 65,000 items were read."
  },
  {
   "metric": "Cash America items in range",
   "value": 0,
-  "note": "Cash America's online search returned nothing again today, so today's list is EZPawn only, with no firearms."
+  "note": "Cash America's online search returned nothing again today (error 404), so today's list is EZPawn only, with no firearms."
  },
  {
   "metric": "Cash America items checked",
@@ -16,32 +16,32 @@
  },
  {
   "metric": "Gold pieces priced vs. melt",
-  "value": 4563,
-  "note": "EZPawn only."
+  "value": 1009,
+  "note": "EZPawn only, partial scan."
  },
  {
   "metric": "Gold listed below melt",
   "value": 0,
-  "note": "Closest was a 10k box chain priced right at melt, so no profit after tax."
+  "note": "Closest was a 14k box chain priced about 10% over melt."
  },
  {
   "metric": "Deals flagged",
   "value": 18,
-  "note": "EZPawn only. None new since yesterday; all 18 of yesterday's are still listed at the same prices. A newly listed Stihl concrete saw ($301, no model given) was checked but did not clear the $75 profit minimum."
+  "note": "EZPawn only. None new. 15 of yesterday's 18 were confirmed still listed at the same prices; the other 3 are at stores the scan could not reach today and are carried over unchecked."
  },
  {
   "metric": "Gold price used ($/oz)",
-  "value": 3648.04,
+  "value": 3590.54,
   "note": "metalcharts.org spot"
  },
  {
   "metric": "Silver price used ($/oz)",
-  "value": 42.77,
+  "value": 41.12,
   "note": "metalcharts.org spot"
  },
  {
   "metric": "Updated",
-  "value": "Updated Mon 5:20 am",
+  "value": "Updated Tue 5:30 am",
   "note": "Last scan time, Houston time"
  }
 ]
