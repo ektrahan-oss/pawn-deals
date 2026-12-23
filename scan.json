@@ -1,13 +1,13 @@
 [
  {
   "metric": "EZPawn items scanned",
-  "value": 19734,
-  "note": "Partial scan: EZPawn's site started refusing requests partway through, so only about a third of the usual 65,000 items were read."
+  "value": 65048,
+  "note": "Full scan today."
  },
  {
   "metric": "Cash America items in range",
   "value": 0,
-  "note": "Cash America's online search returned nothing again today (error 404), so today's list is EZPawn only, with no firearms."
+  "note": "Cash America's online search returned nothing again today, so today's list is EZPawn only, with no firearms."
  },
  {
   "metric": "Cash America items checked",
@@ -16,32 +16,32 @@
  },
  {
   "metric": "Gold pieces priced vs. melt",
-  "value": 1009,
-  "note": "EZPawn only, partial scan."
+  "value": 4569,
+  "note": "EZPawn only."
  },
  {
   "metric": "Gold listed below melt",
   "value": 0,
-  "note": "Closest was a 14k box chain priced about 10% over melt."
+  "note": "Closest was a 10k box chain priced about 2% over melt."
  },
  {
   "metric": "Deals flagged",
-  "value": 18,
-  "note": "EZPawn only. None new. 15 of yesterday's 18 were confirmed still listed at the same prices; the other 3 are at stores the scan could not reach today and are carried over unchecked."
+  "value": 22,
+  "note": "EZPawn only. 5 new. 17 of yesterday's 18 are still listed at the same prices; the $350 Neverfull is gone."
  },
  {
   "metric": "Gold price used ($/oz)",
-  "value": 3590.54,
+  "value": 3606.0,
   "note": "metalcharts.org spot"
  },
  {
   "metric": "Silver price used ($/oz)",
-  "value": 41.12,
+  "value": 41.5,
   "note": "metalcharts.org spot"
  },
  {
   "metric": "Updated",
-  "value": "Updated Tue 5:30 am",
+  "value": "Updated Wed 5:22 am",
   "note": "Last scan time, Houston time"
  }
 ]
