@@ -1,8 +1,8 @@
 [
  {
   "metric": "EZPawn items scanned",
-  "value": 13950,
-  "note": "Partial scan: EZPawn's site stopped answering partway through again, so only about 20% of the usual items (19 of 90 stores) were checked."
+  "value": 19512,
+  "note": "Partial scan: EZPawn's site stopped answering partway through again, so only 26 of 88 stores were checked."
  },
  {
   "metric": "Cash America items in range",
@@ -16,7 +16,7 @@
  },
  {
   "metric": "Gold pieces priced vs. melt",
-  "value": 739,
+  "value": 1066,
   "note": "EZPawn only, partial scan."
  },
  {
@@ -27,7 +27,7 @@
  {
   "metric": "Deals flagged",
   "value": 23,
-  "note": "EZPawn only. 0 new. All 23 of yesterday's deals are still listed at the same prices (8 were re-checked one by one because their stores were not reached by the scan)."
+  "note": "EZPawn only. 0 new. All 23 of yesterday's deals are still listed at the same prices (7 were re-checked one by one because their stores were not reached by the scan)."
  },
  {
   "metric": "Gold price used ($/oz)",
@@ -41,7 +41,7 @@
  },
  {
   "metric": "Updated",
-  "value": "Updated Fri 5:20 am",
+  "value": "Updated Sat 5:21 am",
   "note": "Last scan time, Houston time"
  }
 ]
