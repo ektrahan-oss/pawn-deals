@@ -1,8 +1,8 @@
 [
  {
   "metric": "EZPawn items scanned",
-  "value": 19512,
-  "note": "Partial scan: EZPawn's site stopped answering partway through again, so only 26 of 88 stores were checked."
+  "value": 21572,
+  "note": "Partial scan: EZPawn's site started refusing requests partway through again, so only 29 of 88 stores were checked."
  },
  {
   "metric": "Cash America items in range",
@@ -16,22 +16,22 @@
  },
  {
   "metric": "Gold pieces priced vs. melt",
-  "value": 1066,
+  "value": 1495,
   "note": "EZPawn only, partial scan."
  },
  {
   "metric": "Gold listed below melt",
   "value": 0,
-  "note": "Closest was a 14k box chain in La Porte priced about 8% over melt."
+  "note": "Closest was a 10k box chain on Federal Rd priced about 1% over melt, if its listed 16 grams is right (the title says 7.5 grams)."
  },
  {
   "metric": "Deals flagged",
   "value": 23,
-  "note": "EZPawn only. 0 new. All 23 of yesterday's deals are still listed at the same prices (7 were re-checked one by one because their stores were not reached by the scan)."
+  "note": "EZPawn only. 0 new. All 23 of yesterday's deals are still listed at the same prices (6 were re-checked one by one because their stores were not reached by the scan)."
  },
  {
   "metric": "Gold price used ($/oz)",
-  "value": 3639.67,
+  "value": 3639.8,
   "note": "metalcharts.org spot"
  },
  {
@@ -41,7 +41,7 @@
  },
  {
   "metric": "Updated",
-  "value": "Updated Sat 5:21 am",
+  "value": "Updated Sun 5:22 am",
   "note": "Last scan time, Houston time"
  }
 ]
