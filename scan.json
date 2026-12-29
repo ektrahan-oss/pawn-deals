@@ -1,13 +1,13 @@
 [
  {
   "metric": "EZPawn items scanned",
-  "value": 17851,
-  "note": "Partial scan: EZPawn's site refused requests partway through again, so only about 22 of 88 stores were checked."
+  "value": 21409,
+  "note": "Partial scan: EZPawn's site refused requests partway through again, so only about 28 of 88 stores were checked."
  },
  {
   "metric": "Cash America items in range",
   "value": 0,
-  "note": "Cash America's online search returned nothing again today, so today's list is EZPawn only, with no firearms."
+  "note": "Cash America's online search returned nothing again today (its search service answered with an error), so today's list is EZPawn only, with no firearms."
  },
  {
   "metric": "Cash America items checked",
@@ -16,32 +16,32 @@
  },
  {
   "metric": "Gold pieces priced vs. melt",
-  "value": 864,
+  "value": 1368,
   "note": "EZPawn only, partial scan."
  },
  {
   "metric": "Gold listed below melt",
   "value": 0,
-  "note": "Closest was a 14k box chain (3.1 grams) in La Porte priced about 10% over melt."
+  "note": "Closest was a 10k box chain in Houston (Federal Rd) priced about 2% over melt if its 16 gram weight is right; the listing title says 7.5 grams, so it was left off."
  },
  {
   "metric": "Deals flagged",
-  "value": 26,
-  "note": "EZPawn only. 3 new. All 23 of yesterday's deals are still listed at the same prices (7 were re-checked one by one because their stores were not reached by the scan)."
+  "value": 27,
+  "note": "EZPawn only. 1 new. All 26 of yesterday's deals are still listed at the same prices (6 were re-checked one by one because their stores were not reached by the scan)."
  },
  {
   "metric": "Gold price used ($/oz)",
-  "value": 3599.32,
+  "value": 3594.41,
   "note": "metalcharts.org spot"
  },
  {
   "metric": "Silver price used ($/oz)",
-  "value": 41.8,
+  "value": 42.33,
   "note": "metalcharts.org spot"
  },
  {
   "metric": "Updated",
-  "value": "Updated Mon 5:22 am",
+  "value": "Updated Tue 5:20 am",
   "note": "Last scan time, Houston time"
  }
 ]
