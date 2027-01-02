@@ -1,8 +1,8 @@
 [
  {
   "metric": "EZPawn items scanned",
-  "value": 11590,
-  "note": "Partial scan: EZPawn's site stopped answering partway through again, so only about 15 of the 88 stores were reached."
+  "value": 63918,
+  "note": "Full scan of the EZPawn stores in range."
  },
  {
   "metric": "Cash America items in range",
@@ -16,22 +16,22 @@
  },
  {
   "metric": "Gold pieces priced vs. melt",
-  "value": 662,
-  "note": "EZPawn only, partial scan."
+  "value": 4458,
+  "note": "EZPawn only."
  },
  {
   "metric": "Gold listed below melt",
   "value": 0,
-  "note": "None found in the stores reached."
+  "note": "None found. The closest was a 10k chain at about 3% over melt."
  },
  {
   "metric": "Deals flagged",
-  "value": 24,
-  "note": "EZPawn only. 0 new. 24 of the last list's 27 deals are still listed at the same prices (13 were re-checked one by one because their stores were not reached by the scan). Dropped: the Honda EB6500X generator and the LV Speedy Bandouliere 40 are no longer listed, and the LV Speedy 35 was relisted at $589.99 (was $286.99)."
+  "value": 28,
+  "note": "EZPawn only. 4 new: a Millermatic 211 welder, two Hilti DX 460 nailers and a Fender listed as an American Ultra Strat. All 24 of yesterday's deals are still listed at the same prices."
  },
  {
   "metric": "Gold price used ($/oz)",
-  "value": 3575.9,
+  "value": 3575.68,
   "note": "metalcharts.org spot"
  },
  {
@@ -41,7 +41,7 @@
  },
  {
   "metric": "Updated",
-  "value": "Updated Fri 5:20 am",
+  "value": "Updated Sat 5:20 am",
   "note": "Last scan time, Houston time"
  }
 ]
